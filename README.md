@@ -13,7 +13,7 @@ Building AI-powered SaaS products, intelligent automation systems, and scalable 
 * 🌱 Learning: Advanced AI Systems, LLMs & SaaS Architecture
 * 👯 Open To: Freelance Projects, SaaS Development & Collaborations
 * 💬 Ask Me About: Next.js, AI Applications, Full Stack Development
-* 📫 Contact: [bhatmajid707@gmail.com](mailto:bhatmajid707@gmail.com)
+* 📫 Contact: [wahidyaseen01@gmail.com](mailto:bhatmajid707@gmail.com)
 * ⚡ Founder of RG-Studios
 
 ## 🌐 Socials:
