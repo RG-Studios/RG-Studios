@@ -7,7 +7,7 @@ Building AI-powered SaaS products, intelligent automation systems, and scalable 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=RG-Studios&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-📫 Contact: **bhatmajid707@gmail.com**
+📫 Contact: **wahidyaseen01@gmail.com**
 
 * 🔭 Currently Building: RecruitIQ, Pic Reborn & AI App Builder
 * 🌱 Learning: Advanced AI Systems, LLMs & SaaS Architecture
